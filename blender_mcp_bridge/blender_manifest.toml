@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "blender_mcp_bridge"
+version = "1.0.0"
+name = "Blender MCP Bridge"
+tagline = "Local TCP bridge allowing Antigravity MCP to control Blender 5.0+"
+maintainer = "Antigravity User <local@localhost>"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["System", "3D View", "Development"]
+
+[permissions]
+network = "Opens a localhost-only TCP server (127.0.0.1) to receive commands from the local MCP server."
+files = "Reads and writes scene files, imported/exported assets, and temporary viewport/render screenshots."
